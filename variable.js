@@ -8,5 +8,5 @@ let empName="Santhosh";
     console.log(empage);
 }
 
-console.log(empage);
+//console.log(empage);
 console.log(empName);
