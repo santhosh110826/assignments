@@ -53,5 +53,5 @@ let age=30;
 
 console.log("Details are: "+surname+" "+firstname+" and "+age);
 console.log(age);  
-console.log("Details are: ${surname} ${firstname} and ${age}");
+console.log(`Details are: ${surname} ${firstname} and ${age}`);
 
